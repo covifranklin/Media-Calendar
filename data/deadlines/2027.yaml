@@ -1,3 +1,30 @@
+- id: 1cb034d5-4171-5e95-a7de-d959a38ff6c7
+  name: LONG TERM
+  category: funding_round
+  organization: TorinoFilmLab
+  url: https://www.torinofilmlab.it/
+  deadline_date: '2027-01-13'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: 'LONG TERM Deadline for applications: 16 December 2026 Call for applications
+    open TFL Audience Design Fund 2027 SHORT TERM Deadline for applications: 13 January
+    2027'
+  eligibility_notes: Important international lab ecosystem covering feature film,
+    series, and co-production support.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://www.torinofilmlab.it/
+  tags:
+  - lab
+  - must_have
+  - funding_round
+  - new_opportunity
+  year: 2027
 - id: bbe43628-7d68-5e43-a03a-6db00c0ea8f3
   name: Projects
   category: funding_round
@@ -493,31 +520,6 @@
   - lab_application
   - producer_training
   - networking
-  year: 2027
-- id: 53626afa-c13d-5e39-bc05-1476b0c39baa
-  name: Producers Fellowship Application
-  category: fellowship
-  organization: Sundance Institute
-  url: https://www.sundance.org/initiatives/producers-program/
-  deadline_date: '2027-02-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: "All applicants will receive notification of their application\u2019\
-    s first-round status via email no later than March 25, 2027."
-  eligibility_notes: Open to all independent aspiring producers.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-11-23'
-  source_url: https://www.sundance.org/initiatives/producers-program/
-  tags:
-  - fellowship
-  - must_have
-  - lab_application
-  - new_opportunity
   year: 2027
 - id: e9ec8771-24a5-521e-a501-c2644fa71276
   name: Producers Lab Dates
@@ -1168,6 +1170,57 @@
   - networking
   - education
   year: 2027
+- id: f0b13669-188d-5ffb-9988-17d15901b1fb
+  name: Co-Pro Pitching Sessions 2027
+  category: other
+  organization: Series Mania Forum
+  url: https://seriesmania.com/forum/en/
+  deadline_date: '2027-03-23'
+  early_deadline_date: null
+  event_start_date: '2027-03-23'
+  event_end_date: '2027-03-25'
+  description: "Co-Pro Pitching Sessions The call for projects is now open! See more\
+    \ 2027 TEASER See what\u2019s waiting for you next march!"
+  eligibility_notes: Projects from creators and producers looking to develop series.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://seriesmania.com/forum/en/
+  tags:
+  - market
+  - must_have
+  - pitching_sessions
+  - new_opportunity
+  year: 2027
+- id: 7570f6f6-e995-5b28-8d90-b5f67c6732dd
+  name: Contacts
+  category: industry_forum
+  organization: Series Mania Forum
+  url: https://seriesmania.com/forum/en/
+  deadline_date: '2027-03-23'
+  early_deadline_date: null
+  event_start_date: '2027-03-23'
+  event_end_date: '2027-03-25'
+  description: Contacts Press Archives OK From March 23 to 25, 2027 In Lille and online
+    SERIES MANIA FORUM
+  eligibility_notes: One of the strongest TV-focused international marketplaces for
+    series development, pitching, and financing.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://seriesmania.com/forum/en/
+  tags:
+  - market
+  - must_have
+  - industry_forum
+  - new_opportunity
+  year: 2027
 - id: 2200eaed-d0ae-55c1-b992-4a954d6dab68
   name: Press Registrations for Series Mania Forum
   category: industry_forum
@@ -1219,6 +1272,31 @@
   - festival_submission
   - new_opportunity
   - co-production
+  year: 2027
+- id: 53626afa-c13d-5e39-bc05-1476b0c39baa
+  name: Producers Fellowship Application
+  category: fellowship
+  organization: Sundance Institute
+  url: https://www.sundance.org/initiatives/producers-program/
+  deadline_date: '2027-03-25'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: "All applicants will receive notification of their application\u2019\
+    s first-round status via email no later than March 25, 2027."
+  eligibility_notes: Open to emerging producers in both fiction and nonfiction categories.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://www.sundance.org/initiatives/producers-program/
+  tags:
+  - fellowship
+  - must_have
+  - lab_application
+  - new_opportunity
   year: 2027
 - id: bfcc85f7-1426-526a-87d2-37ba098349e6
   name: Sundance Institute - Producers Program
@@ -1666,6 +1744,32 @@
   - industry_forum
   - high
   year: 2027
+- id: a8e636ea-0359-59b2-a3bf-717a314e6d80
+  name: Hot Docs Festival Package Submissions
+  category: festival_submission
+  organization: Hot Docs
+  url: https://hotdocs.ca/industry/conference/hot-docs-forum
+  deadline_date: '2027-05-02'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Hot Docs Festival will return April 23 to May 2, 2027. Festival packages
+    are on sale now!
+  eligibility_notes: Top-tier documentary pitching and financing forum within the
+    Hot Docs industry program.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://hotdocs.ca/industry/conference/hot-docs-forum
+  tags:
+  - market
+  - must_have
+  - festival_submission
+  - new_opportunity
+  year: 2027
 - id: fa11d3dd-edfe-5ff8-99bf-64f2104201e9
   name: Hot Docs Industry Conference and Market 2027
   category: festival_submission
@@ -1692,31 +1796,58 @@
   - festival_submission
   - new_opportunity
   year: 2027
-- id: 6bc901af-03a6-5e5c-93dd-2017ef882bd8
-  name: '4Skills: NFTS Pathways to Self-Shooting for Factual TV Production'
-  category: fellowship
-  organization: NFTS
-  url: https://nfts.co.uk/courses/short-courses
+- id: eeda4330-65d7-56d7-b957-67c837c1703c
+  name: "March\xE9 du Film Industry Forum 2027"
+  category: industry_forum
+  organization: Festival de Cannes
+  url: https://www.marchedufilm.com/
   deadline_date: '2027-05-19'
   early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: Short course 4Skills | NFTS Pathways to Self-Shooting for Factual TV
-    production 4Skills | NFTS Pathways to Self-Shooting for Factual TV production
-    North 19 May/27 Application deadline 19 May 2027
-  eligibility_notes: Large catalogue of professional skill-building opportunities
-    across film, TV, factual, and craft disciplines.
+  event_start_date: '2027-05-11'
+  event_end_date: '2027-05-19'
+  description: 'Join us in Cannes from 11 to 19 May 2027! Experience the world''s
+    #1 film market, offering unmatched networking opportunities across 250 industry
+    events...'
+  eligibility_notes: Open to industry professionals seeking networking and partnership
+    opportunities.
   notification_windows:
   - 30
   - 14
   - 3
   status: confirmed
-  last_verified_date: '2026-11-23'
-  source_url: https://nfts.co.uk/courses/short-courses
+  last_verified_date: '2026-11-30'
+  source_url: https://www.marchedufilm.com/
   tags:
-  - fellowship
-  - factual_tv
-  - self_shooting
+  - film market
+  - networking
+  - industry forum
+  - business opportunities
+  year: 2027
+- id: 41abafda-2b35-5c11-b5fb-fa64ceb10092
+  name: The heart
+  category: industry_forum
+  organization: Festival de Cannes
+  url: https://www.marchedufilm.com/
+  deadline_date: '2027-05-19'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: 'The heart of the film industry Join us in Cannes from 11 to 19 May
+    2027! > Watch the #MDF26 wrap-up! #1 film market in the world'
+  eligibility_notes: Core Cannes market and accreditation source for attendance, networking,
+    screenings, and business opportunities.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-11-30'
+  source_url: https://www.marchedufilm.com/
+  tags:
+  - market
+  - must_have
+  - industry_forum
+  - new_opportunity
   year: 2027
 - id: 228718d5-af79-5861-af91-9e90a3deb07f
   name: 2027 Tribeca Creators Market
@@ -1786,14 +1917,13 @@
     \ open to all documentary makers, local and international, and we welcome applications\
     \ from established, emerging as well as first-time filmmakers."
   eligibility_notes: Open to all documentary makers, including established, emerging,
-    and first-time filmmakers. Projects must not be completed works that have already
-    premiered or short films.
+    and first-time filmmakers.
   notification_windows:
   - 30
   - 14
   - 3
   status: confirmed
-  last_verified_date: '2026-11-16'
+  last_verified_date: '2026-11-30'
   source_url: https://www.sheffdocfest.com/meetmarket
   tags:
   - documentary
