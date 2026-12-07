@@ -1,3 +1,26 @@
+- id: 236a8186-c9ef-594e-ad72-142caf31f50c
+  name: Story Producing for Unscripted Formats Course
+  category: fellowship
+  organization: NFTS
+  url: https://nfts.co.uk/courses/short-courses
+  deadline_date: '2027-01-04'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Short course Story Producing for Unscripted Formats Application deadline
+    4 Jan 2027
+  eligibility_notes: Part-time course suited for individuals in the film and TV industry.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-07'
+  source_url: https://nfts.co.uk/courses/short-courses
+  tags:
+  - fellowship
+  - new_opportunity
+  year: 2027
 - id: 1cb034d5-4171-5e95-a7de-d959a38ff6c7
   name: LONG TERM
   category: funding_round
@@ -104,34 +127,6 @@
   - film
   - television
   - digital media
-  year: 2027
-- id: 9c8035c1-7b50-52f3-8ab4-cc1e404564a1
-  name: 2027 Film & TV Funding Award Application
-  category: funding_round
-  organization: The Whickers
-  url: https://www.whickerawards.com/apply/film-and-tv/
-  deadline_date: '2027-01-22'
-  early_deadline_date: '2026-11-24'
-  event_start_date: null
-  event_end_date: null
-  description: 'The Film & TV Funding Award is awarded annually to an emerging filmmaker
-    from anywhere in the world with the most promising pitch for a director-led documentary...
-    Key dates for 2027: 24th November 2026: Applications open, 22nd January 2027:
-    Applications close.'
-  eligibility_notes: Open to filmmakers worldwide, focusing on first-time documentary
-    directors with complete criteria outlined.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-11-09'
-  source_url: https://www.whickerawards.com/apply/film-and-tv/
-  tags:
-  - fund
-  - funding_round
-  - documentary
-  - emerging_filmmakers
   year: 2027
 - id: c8ddf34f-f2ca-5c02-a722-cffcbfa51a02
   name: FIPADOC Industry Days 2027
@@ -1568,8 +1563,8 @@
   url: https://www.visionsdureel.ch/en/industry/
   deadline_date: '2027-04-14'
   early_deadline_date: null
-  event_start_date: '2027-04-09'
-  event_end_date: '2027-04-18'
+  event_start_date: '2027-04-14'
+  event_end_date: '2027-04-22'
   description: "VdR\u2013Industry will take place from April 14 to April 22... a high-end\
     \ projects selection carefully crafted by VdR\u2013Industry will bring together\
     \ a broad spectrum of international professionals."
@@ -1579,7 +1574,7 @@
   - 14
   - 3
   status: confirmed
-  last_verified_date: '2026-06-22'
+  last_verified_date: '2026-12-07'
   source_url: https://www.visionsdureel.ch/en/industry/
   tags:
   - documentary
@@ -1587,6 +1582,8 @@
   - pitching
   - professional development
   - networking
+  - project presentation
+  - industry event
   year: 2027
 - id: ab579fcd-a676-5eac-8827-bc98e69848e5
   name: One World International Human Rights Film Festival Submission
@@ -1823,6 +1820,29 @@
   - industry forum
   - business opportunities
   year: 2027
+- id: 12ba93d7-aa32-501b-a408-f98355b7ee61
+  name: NFTS Pathways to Self-Shooting for Factual TV Production Course
+  category: fellowship
+  organization: NFTS
+  url: https://nfts.co.uk/courses/short-courses
+  deadline_date: '2027-05-19'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Short course 4Skills | NFTS Pathways to Self-Shooting for Factual TV
+    production Application deadline 19 May 2027
+  eligibility_notes: Ideal for those interested in factual TV production roles.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-07'
+  source_url: https://nfts.co.uk/courses/short-courses
+  tags:
+  - fellowship
+  - new_opportunity
+  year: 2027
 - id: 41abafda-2b35-5c11-b5fb-fa64ceb10092
   name: The heart
   category: industry_forum
@@ -1966,6 +1986,82 @@
   - lab
   - must_have
   - lab_application
+  - new_opportunity
+  year: 2027
+- id: ff0906ff-44fc-5f73-879a-1d98bc55f576
+  name: Banff World Media Festival 2027 Registration
+  category: industry_forum
+  organization: Banff World Media Festival
+  url: https://banffmediafestival.playbackonline.ca/
+  deadline_date: '2027-06-13'
+  early_deadline_date: null
+  event_start_date: '2027-06-13'
+  event_end_date: '2027-06-16'
+  description: Join the global screen industry in Banff, June 13-16, 2027. Registration
+    is open.
+  eligibility_notes: Open to participants in scripted, unscripted, kids, and career-acceleration
+    initiatives.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-07'
+  source_url: https://banffmediafestival.playbackonline.ca/
+  tags:
+  - festival_submission
+  - market
+  - new_opportunity
+  year: 2027
+- id: 5645a372-cac1-5cf2-a4fb-bd2170f214ea
+  name: Open video
+  category: festival_submission
+  organization: Banff World Media Festival
+  url: https://banffmediafestival.playbackonline.ca/
+  deadline_date: '2027-06-13'
+  early_deadline_date: null
+  event_start_date: '2027-06-13'
+  event_end_date: '2027-06-16'
+  description: . Open video Open the festival video Registration is open Join the
+    global screen industry in Banff, June 13-16, 2027. Register now
+  eligibility_notes: Important screen-industry marketplace spanning scripted, unscripted,
+    kids, and career-acceleration initiatives. Complemented below with programme-specific
+    access opportunities.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-07'
+  source_url: https://banffmediafestival.playbackonline.ca/
+  tags:
+  - market
+  - must_have
+  - festival_submission
+  - new_opportunity
+  year: 2027
+- id: c3336f4b-5724-5164-8f72-ecb8c479f2a6
+  name: Rockie Awards 2027 Submissions
+  category: festival_submission
+  organization: Banff World Media Festival
+  url: https://banffmediafestival.playbackonline.ca/
+  deadline_date: '2027-06-13'
+  early_deadline_date: null
+  event_start_date: '2027-06-13'
+  event_end_date: '2027-06-16'
+  description: Entries for the 2027 Rockie Awards are open. Enter today to gain recognition
+    among the best in global screen content.
+  eligibility_notes: Entries are open to creators and producers of global screen content.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-07'
+  source_url: https://banffmediafestival.playbackonline.ca/
+  tags:
+  - festival_submission
+  - awards
   - new_opportunity
   year: 2027
 - id: fe1530cb-bb69-51ec-a2e3-20fe98c1e285
