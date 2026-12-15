@@ -21,59 +21,6 @@
   - fellowship
   - new_opportunity
   year: 2027
-- id: 1cb034d5-4171-5e95-a7de-d959a38ff6c7
-  name: LONG TERM
-  category: funding_round
-  organization: TorinoFilmLab
-  url: https://www.torinofilmlab.it/
-  deadline_date: '2027-01-13'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: 'LONG TERM Deadline for applications: 16 December 2026 Call for applications
-    open TFL Audience Design Fund 2027 SHORT TERM Deadline for applications: 13 January
-    2027'
-  eligibility_notes: Important international lab ecosystem covering feature film,
-    series, and co-production support.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-11-30'
-  source_url: https://www.torinofilmlab.it/
-  tags:
-  - lab
-  - must_have
-  - funding_round
-  - new_opportunity
-  year: 2027
-- id: bbe43628-7d68-5e43-a03a-6db00c0ea8f3
-  name: Projects
-  category: funding_round
-  organization: TorinoFilmLab
-  url: https://www.torinofilmlab.it/
-  deadline_date: '2027-01-13'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: 'Projects Find your TFL activity Hot now Call for applications open
-    TFL Audience Design Fund 2027 Deadline for applications: 13 January 2027'
-  eligibility_notes: Important international lab ecosystem covering feature film,
-    series, and co-production support.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-10-26'
-  source_url: https://www.torinofilmlab.it/
-  tags:
-  - lab
-  - must_have
-  - funding_round
-  - new_opportunity
-  year: 2027
 - id: be61529e-7eb5-5009-955e-aeb1a69ec8d5
   name: TFL Audience Design Fund 2027 Application
   category: funding_round
@@ -127,6 +74,87 @@
   - film
   - television
   - digital media
+  year: 2027
+- id: 6066cae0-8768-5acf-a6dd-d1f3afb9e0a9
+  name: Market Badge Regular Rate Registration
+  category: industry_forum
+  organization: Berlinale
+  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
+  deadline_date: '2027-01-14'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Early Bear Rate is now over - secure your Market Badge at the Regular
+    Rate until January 14, 2027.
+  eligibility_notes: Essential for those looking to participate in the European Film
+    Market activities.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
+  tags:
+  - market
+  - high
+  - industry_forum
+  - new_opportunity
+  year: 2027
+- id: 76b93754-e1f4-5097-8c7c-4ac99003381b
+  name: Programme
+  category: industry_forum
+  organization: Berlinale
+  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
+  deadline_date: '2027-01-14'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Programme Archive Partners EFM Accreditation EFM Accreditation 2027
+    is now open! Early Bear Rate is now over - secure your Market Badge at the Regular
+    Rate until January 14, 2027.
+  eligibility_notes: Tracks European Film Market badge windows and access rules for
+    one of the most important global film-business gatherings.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
+  tags:
+  - market
+  - high
+  - industry_forum
+  - new_opportunity
+  year: 2027
+- id: 382a3b68-d4eb-5463-956e-c28b98d47e2a
+  name: The Whickers Film & TV Funding Award 2027
+  category: funding_round
+  organization: The Whickers
+  url: https://www.whickerawards.com/apply/film-and-tv/
+  deadline_date: '2027-01-22'
+  early_deadline_date: '2026-11-24'
+  event_start_date: null
+  event_end_date: null
+  description: 'Applications are now open. Key dates for 2027 : 24th November 2026:
+    Applications open 22nd January 2027 (12pm midday GMT): Applications close Late
+    April 2027: Shortlisted projects announced June 2027: Finalists pitch their projects
+    at Sheffield DocFest'
+  eligibility_notes: Open to first-time filmmakers with a feature (50+ minute) documentary
+    at the late development to early production stage. Must be a director-led project.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.whickerawards.com/apply/film-and-tv/
+  tags:
+  - funding
+  - documentary
+  - emerging filmmakers
+  - director-led
   year: 2027
 - id: c8ddf34f-f2ca-5c02-a722-cffcbfa51a02
   name: FIPADOC Industry Days 2027
@@ -516,6 +544,86 @@
   - producer_training
   - networking
   year: 2027
+- id: 54a1a08a-767d-5329-bb4e-bf2d5448f5d5
+  name: 2026 Spotlight Producers Residency
+  category: lab_application
+  organization: Film Independent
+  url: https://www.filmindependent.org/programs/applications/
+  deadline_date: '2027-02-08'
+  early_deadline_date: '2027-01-25'
+  event_start_date: null
+  event_end_date: null
+  description: '2027 Spotlight Producers Residency Applications open: December 8,
+    2026 Non-Member Deadline: January 25, 2027 Film Independent Member Extended Deadline:
+    February 8, 2027'
+  eligibility_notes: Aimed at up-and-coming producers from underrepresented communities.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.filmindependent.org/programs/applications/
+  tags:
+  - lab
+  - '2026'
+  - producers
+  - lab_application
+  - new_opportunity
+  year: 2027
+- id: 1cb034d5-4171-5e95-a7de-d959a38ff6c7
+  name: LONG TERM
+  category: funding_round
+  organization: TorinoFilmLab
+  url: https://www.torinofilmlab.it/
+  deadline_date: '2027-02-08'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: 'LONG TERM Deadline for applications: 16 December 2026 Call for applications
+    open TFL Audience Design Fund 2027 SHORT TERM Deadline for applications: 13 January
+    2027'
+  eligibility_notes: Important international lab ecosystem covering feature film,
+    series, and co-production support.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.torinofilmlab.it/
+  tags:
+  - lab
+  - must_have
+  - funding_round
+  - new_opportunity
+  year: 2027
+- id: bbe43628-7d68-5e43-a03a-6db00c0ea8f3
+  name: Projects
+  category: funding_round
+  organization: TorinoFilmLab
+  url: https://www.torinofilmlab.it/
+  deadline_date: '2027-02-08'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: 'Projects Find your TFL activity Hot now Call for applications open
+    TFL Audience Design Fund 2027 Deadline for applications: 13 January 2027'
+  eligibility_notes: Important international lab ecosystem covering feature film,
+    series, and co-production support.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.torinofilmlab.it/
+  tags:
+  - lab
+  - must_have
+  - funding_round
+  - new_opportunity
+  year: 2027
 - id: e9ec8771-24a5-521e-a501-c2644fa71276
   name: Producers Lab Dates
   category: lab_application
@@ -653,6 +761,34 @@
   - market
   - high
   - festival_submission
+  - new_opportunity
+  year: 2027
+- id: ef7a18b4-efd9-519e-a38f-57c136388def
+  name: 2027 Documentary Story Lab
+  category: lab_application
+  organization: Film Independent
+  url: https://www.filmindependent.org/programs/applications/
+  deadline_date: '2027-02-16'
+  early_deadline_date: '2027-02-01'
+  event_start_date: null
+  event_end_date: null
+  description: '2027 Documentary Story Lab Applications Open: December 8, 2026 Non-Member
+    Deadline: February 1, 2027 Film Independent Member Extended Deadline: February
+    16, 2027'
+  eligibility_notes: Open to filmmakers of all backgrounds with an extended deadline
+    for members.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.filmindependent.org/programs/applications/
+  tags:
+  - lab
+  - '2027'
+  - documentary
+  - lab_application
   - new_opportunity
   year: 2027
 - id: d70c2b68-5c07-5163-8400-ae32e059152e
@@ -1791,6 +1927,31 @@
   - industry_forum
   - high
   - festival_submission
+  - new_opportunity
+  year: 2027
+- id: 6c8ad78c-77d8-52f3-9d03-53ab29917b20
+  name: Blended
+  category: fellowship
+  organization: NFTS
+  url: https://nfts.co.uk/courses/short-courses
+  deadline_date: '2027-05-19'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: Blended In person Online North 19 May/27 Application deadline 19 May
+    2027
+  eligibility_notes: Large catalogue of professional skill-building opportunities
+    across film, TV, factual, and craft disciplines.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://nfts.co.uk/courses/short-courses
+  tags:
+  - fellowship
+  - high
   - new_opportunity
   year: 2027
 - id: eeda4330-65d7-56d7-b957-67c837c1703c

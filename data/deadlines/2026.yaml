@@ -1,140 +1,9 @@
-- id: 84b39e46-ce11-5912-8aae-8b49750eed99
-  name: Archive
-  category: industry_forum
-  organization: Berlinale
-  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  deadline_date: '2026-12-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: 'Archive Partners EFM Accreditation Please note: The accreditation
-    for the European Film Market 2027 opens during the first week of November 2026.
-    Updated information will be published below. Early Bear rate ends December 10,
-    2026.'
-  eligibility_notes: Tracks European Film Market badge windows and access rules for
-    one of the most important global film-business gatherings.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-10-19'
-  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  tags:
-  - market
-  - high
-  - industry_forum
-  - new_opportunity
-  year: 2026
-- id: a9e99345-e745-5351-b456-52db4ee7fd0b
-  name: Early Bird Accreditation Discount Deadline
-  category: funding_round
-  organization: Berlinale
-  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  deadline_date: '2026-12-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: Early Bear rate ends December 10, 2026.
-  eligibility_notes: Applicable to those seeking professional badges for attending
-    the EFM.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-10-19'
-  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  tags:
-  - market
-  - funding_round
-  - early_bird_discount
-  year: 2026
-- id: 51ddc35e-fb55-5de8-bb58-8db5e2b4df92
-  name: Early Bird Market Badge Registration
-  category: industry_forum
-  organization: Berlinale
-  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  deadline_date: '2026-12-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: Get your Market Badge and secure your Early Bear rate by December 10,
-    2026.
-  eligibility_notes: Targeted at industry professionals who need to secure their badges
-    early for financial benefits.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-11-09'
-  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  tags:
-  - market
-  - high
-  - industry_forum
-  - new_opportunity
-  year: 2026
-- id: a54af91a-ce0b-5282-80d5-2b7d6d876b71
-  name: Hot Docs Forum & Deal Maker Submission
-  category: festival_submission
-  organization: Hot Docs
-  url: https://hotdocs.ca/industry/conference/hot-docs-forum
-  deadline_date: '2026-12-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: Submissions for the 2027 Hot Docs Forum & Deal Maker are open with
-    a deadline of December 10, 2026.
-  eligibility_notes: Top-tier documentary pitching and financing forum within the
-    Hot Docs industry programme.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-09-28'
-  source_url: https://hotdocs.ca/industry/conference/hot-docs-forum
-  tags:
-  - market
-  - must_have
-  - festival_submission
-  - new_opportunity
-  year: 2026
-- id: 5cc20a02-683f-540c-a259-630d5e2c54de
-  name: Programme
-  category: industry_forum
-  organization: Berlinale
-  url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  deadline_date: '2026-12-10'
-  early_deadline_date: null
-  event_start_date: null
-  event_end_date: null
-  description: Programme Archive Partners EFM Accreditation EFM Accreditation 2027
-    is now open! Get your Market Badge and secure your Early Bear rate by December
-    10, 2026.
-  eligibility_notes: Tracks European Film Market badge windows and access rules for
-    one of the most important global film-business gatherings.
-  notification_windows:
-  - 30
-  - 14
-  - 3
-  status: confirmed
-  last_verified_date: '2026-11-09'
-  source_url: https://www.efm-berlinale.de/en/services/accreditation/accreditation.html
-  tags:
-  - market
-  - high
-  - industry_forum
-  - new_opportunity
-  year: 2026
 - id: 1e591a20-a293-53bc-96bd-1c2cf46079dd
   name: About TFL
   category: lab_application
   organization: TorinoFilmLab
   url: https://www.torinofilmlab.it/
-  deadline_date: '2026-12-11'
+  deadline_date: '2026-12-16'
   early_deadline_date: null
   event_start_date: null
   event_end_date: null
@@ -147,7 +16,7 @@
   - 14
   - 3
   status: confirmed
-  last_verified_date: '2026-11-30'
+  last_verified_date: '2026-12-15'
   source_url: https://www.torinofilmlab.it/
   tags:
   - lab
@@ -160,7 +29,7 @@
   category: lab_application
   organization: TorinoFilmLab
   url: https://www.torinofilmlab.it/
-  deadline_date: '2026-12-11'
+  deadline_date: '2026-12-16'
   early_deadline_date: null
   event_start_date: null
   event_end_date: null
@@ -173,7 +42,7 @@
   - 14
   - 3
   status: confirmed
-  last_verified_date: '2026-12-07'
+  last_verified_date: '2026-12-15'
   source_url: https://www.torinofilmlab.it/
   tags:
   - lab
@@ -206,6 +75,32 @@
   - lab
   - must_have
   - lab_application
+  - new_opportunity
+  year: 2026
+- id: 0ff83e1b-15ad-51a4-bd6e-04b96fe1d9fc
+  name: SeriesLab 2027
+  category: funding_round
+  organization: TorinoFilmLab
+  url: https://www.torinofilmlab.it/
+  deadline_date: '2026-12-16'
+  early_deadline_date: null
+  event_start_date: null
+  event_end_date: null
+  description: 'Call for applications open SeriesLab 2027 LONG TERM Deadline for applications:
+    16 December 2026 Call for applications open TFL Audience Design Fund 2027'
+  eligibility_notes: Important international lab ecosystem covering feature film,
+    series, and co-production support.
+  notification_windows:
+  - 30
+  - 14
+  - 3
+  status: confirmed
+  last_verified_date: '2026-12-15'
+  source_url: https://www.torinofilmlab.it/
+  tags:
+  - lab
+  - must_have
+  - funding_round
   - new_opportunity
   year: 2026
 - id: 8a9f2901-82b1-532f-9999-e9393955bf12
